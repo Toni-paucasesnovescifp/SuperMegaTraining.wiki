@@ -8,8 +8,10 @@
 * Gestión de usuarios
 * Gestion de workouts
 * Gestión de exercices
-5. Problemas y como solucionarlos
-6. FAQ
+5. Cerrar sesión en el aplicativo
+6. Información adicional del aplicativo (creador, versión, centro, ...)
+7. Problemas y como solucionarlos
+8. FAQ
 
 ***
 
