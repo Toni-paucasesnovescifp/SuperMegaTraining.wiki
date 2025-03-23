@@ -13,18 +13,31 @@
 
 ***
 
-1 - Introducción
+## 1 - Introducción
 SuperMegaTraining es una aplicación de gestión de clientes donde poder asignar de forma fácil y sencilla ejercicios a workouts para tus usuarios.
 
-2 - Requisitos del SO
-- 4 GB de RAM
-- 10 MB de espacio de almacenamiento libre
-- Java instalado
-- Un IDE como por ejemplo Netbeans
+## 2 - Requisitos del SO
+ - 4 GB de RAM
+ - 10 MB de espacio de almacenamiento libre
+ - Java instalado
+ - Un IDE como por ejemplo Netbeans
 
-3 - Instalación y configuración
+## 3 - Instalación y configuración
 - Realizar un "Git clone https://github.com/Toni-paucasesnovescifp/SuperMegaTraining.git" en la ruta donde quieres tener el repositorio.
 - Arrancar el Main del aplicativo
 
-4 - Uso de la aplicación
+## 4 - Uso de la aplicación
 * Inicio de sesión
+
+En la página principal del aplicativo deberás hacer click sobre la flecha dentro del circulo
+
+![image](https://github.com/user-attachments/assets/a7eb6f69-a2c2-4468-8d8f-665afeca32c5)
+
+En la ventana que se abre introduce tu usuario y contraseña
+
+![image](https://github.com/user-attachments/assets/ab977ff8-f060-4004-b844-7a76fa4daca8)
+
+Si el inicio de sesión es correcto la pantalla principal se mostrará y ya estarás listo para empezar a trabajar con el aplicativo
+
+![image](https://github.com/user-attachments/assets/4f25e800-53b2-452e-8b3c-f23633e01bc0)
+
