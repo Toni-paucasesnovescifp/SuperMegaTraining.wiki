@@ -8,6 +8,7 @@
 * Gestión de usuarios
 * Gestion de workouts
 * Gestión de exercices
+* Volver a la pantalla principal
 5. Cerrar sesión en el aplicativo
 6. Información adicional del aplicativo (creador, versión, centro, ...)
 7. Problemas y como solucionarlos
@@ -62,3 +63,34 @@ Para crear, modificar o eliminar un ejercicio de un workout, desde la pantalla p
 En la pantalla de gestión, selecciona el workout a modificar y verás a la derecha la lista de ejercicios asignados al workout seleccionado.
 
 ![image](https://github.com/user-attachments/assets/13a9b043-9e94-4292-abec-d0a9b02ba2d0)
+
+* Vovler a la pantalla principal
+
+Para volver a la pantalla principal y haz click sobre el botón "Volver", de esta forma podrás seleccionar otro usuario sobre el que trabajar.
+
+![image](https://github.com/user-attachments/assets/ff0cb3fc-551c-4269-93a1-3ecbe0c1f7e4)
+
+5. Cerrar sesión en el aplicativo
+
+Para salir correctamente del aplicativo haz click sobre "File" situado arriba derecha y selecciona "sortir".
+
+![image](https://github.com/user-attachments/assets/91bc097f-c51e-44c0-9d26-a273d52fbb08)
+
+6. Información adicional del aplicativo (creador, versión, centro, ...)
+
+Para ver información adicional del aplicativo haz click sobre "File" situado arriba derecha y selecciona "acerca de"
+
+![image](https://github.com/user-attachments/assets/7eb30fa5-2dc5-4e20-aa07-a73d08859590)
+
+Se abrirá un cuadro de diálogo mostrándonos;
+
+* El creador de la aplicación
+
+* La versión de la aplicación
+
+* El colegio a través del cual se desarrolló el aplicativo.
+
+![image](https://github.com/user-attachments/assets/c260e0b0-f8bf-48a3-9672-d2d05f9063d0)
+
+7. Problemas y como solucionarlos
+8. FAQ
