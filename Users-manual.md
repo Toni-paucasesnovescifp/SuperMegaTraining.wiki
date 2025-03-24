@@ -31,7 +31,7 @@ SuperMegaTraining es una aplicación de gestión de clientes donde poder asignar
 ## 4 - Uso de la aplicación
 * Inicio de sesión
 
-Para iniciar sesión debes hacer click sobre la flecha dentro del circulo en la página de inicio de sesión de la aplicación
+Para iniciar sesión haz click sobre la flecha dentro del circulo en la página de inicio de sesión de la aplicación
 
 ![image](https://github.com/user-attachments/assets/a7eb6f69-a2c2-4468-8d8f-665afeca32c5)
 
@@ -39,7 +39,7 @@ En la ventana que se abre introduce tu usuario y contraseña
 
 ![image](https://github.com/user-attachments/assets/ab977ff8-f060-4004-b844-7a76fa4daca8)
 
-Si el inicio de sesión es correcto la pantalla principal se mostrará y ya estarás listo para empezar a trabajar con el aplicativo
+Si el inicio de sesión es correcto la pantalla principal se mostrará y ya estarás listo para empezar a gestionar tus usuarios desde el aplicativo
 
 ![image](https://github.com/user-attachments/assets/4f25e800-53b2-452e-8b3c-f23633e01bc0)
 
