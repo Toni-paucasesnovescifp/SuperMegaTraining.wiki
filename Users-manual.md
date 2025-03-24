@@ -11,8 +11,9 @@
 * Volver a la pantalla principal
 5. Cerrar sesión en el aplicativo
 6. Información adicional del aplicativo
-7. Problemas y como solucionarlos
-8. FAQ
+7. Cerrar el aplicativo
+8. Problemas y como solucionarlos
+9. FAQ
 
 ***
 
@@ -72,9 +73,9 @@ Para volver a la pantalla principal y haz click sobre el botón "Volver", de est
 
 ## 5. Cerrar sesión en el aplicativo
 
-Para salir correctamente del aplicativo haz click sobre "File" situado arriba derecha y selecciona "sortir".
+Para cerrar sesión, desde la pantalla principal, haz click en el botón "Log Out", esta acción te lleva de nuevo al inicio de sesión
 
-![image](https://github.com/user-attachments/assets/91bc097f-c51e-44c0-9d26-a273d52fbb08)
+![image](https://github.com/user-attachments/assets/8b3fc8d9-9225-4291-bf5c-34fe35be7f14)
 
 ## 6. Información adicional del aplicativo
 
@@ -92,6 +93,12 @@ Se abrirá un cuadro de diálogo mostrándonos;
 
 ![image](https://github.com/user-attachments/assets/c260e0b0-f8bf-48a3-9672-d2d05f9063d0)
 
-## 7. Problemas y como solucionarlos
+## 7. Cerrar el aplicativo
 
-## 8. FAQ
+Para salir correctamente del aplicativo haz click sobre "File" situado arriba derecha y selecciona "sortir".
+
+![image](https://github.com/user-attachments/assets/91bc097f-c51e-44c0-9d26-a273d52fbb08)
+
+## 8. Problemas y como solucionarlos
+
+## 9. FAQ
