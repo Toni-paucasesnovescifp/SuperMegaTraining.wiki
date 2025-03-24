@@ -47,7 +47,7 @@ Si el inicio de sesión es correcto la pantalla principal se mostrará y ya esta
 
 Para crear, modificar o eliminar un usuario, desde la pantalla principal, haz click sobre el usuario a gestionar (CRUD por implementar).
 
-## * Gestion de workouts
+### * Gestion de workouts
 
 Para crear, modificar o eliminar un workout de un usuario, desde la pantalla principal, haz click sobre el usuario a gestionar.
 
@@ -56,7 +56,7 @@ Verás la lista de workouts asignados al usuario seleccionado y las opciones par
 ![image](https://github.com/user-attachments/assets/a69ac140-19b3-48f1-8b64-81e74329cd78)
 
 
-## * Gestión de exercices
+### * Gestión de exercices
 
 Para crear, modificar o eliminar un ejercicio de un workout, desde la pantalla principal, haz click sobre el usuario a gestionar (CRUD por implementar).
 
