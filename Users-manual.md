@@ -57,6 +57,20 @@ Verás la lista de workouts asignados al usuario seleccionado y las opciones par
 
 ![image](https://github.com/user-attachments/assets/181bfa2f-04bc-4cf2-bb2f-172609221d07)
 
+### - Añadir un workout
+
+Al hacer click sobre el botón "Añadir Workout" se abre un cuadro de dialogo donde debemos introducir;
+* El comentario que tendrá el workout
+* La fecha en la que asignar el workout al usuario
+* La hora del workout
+
+![image](https://github.com/user-attachments/assets/b73b56ec-c2d5-4bc3-88a5-507c09b430e5)
+
+
+### - Borrar un workout
+
+### - Modificar un workout
+
 ### * Gestión de exercices
 
 Para crear, modificar o eliminar un ejercicio de un workout, desde la pantalla principal, haz click sobre el usuario a gestionar (CRUD por implementar).
