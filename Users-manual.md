@@ -70,13 +70,13 @@ Para volver a la pantalla principal y haz click sobre el botón "Volver", de est
 
 ![image](https://github.com/user-attachments/assets/ff0cb3fc-551c-4269-93a1-3ecbe0c1f7e4)
 
-5. Cerrar sesión en el aplicativo
+## 5. Cerrar sesión en el aplicativo
 
 Para salir correctamente del aplicativo haz click sobre "File" situado arriba derecha y selecciona "sortir".
 
 ![image](https://github.com/user-attachments/assets/91bc097f-c51e-44c0-9d26-a273d52fbb08)
 
-6. Información adicional del aplicativo (creador, versión, centro, ...)
+## 6. Información adicional del aplicativo (creador, versión, centro, ...)
 
 Para ver información adicional del aplicativo haz click sobre "File" situado arriba derecha y selecciona "acerca de"
 
@@ -92,5 +92,6 @@ Se abrirá un cuadro de diálogo mostrándonos;
 
 ![image](https://github.com/user-attachments/assets/c260e0b0-f8bf-48a3-9672-d2d05f9063d0)
 
-7. Problemas y como solucionarlos
-8. FAQ
+## 7. Problemas y como solucionarlos
+
+## 8. FAQ
