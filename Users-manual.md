@@ -64,8 +64,11 @@ Al hacer click sobre el botón "Añadir Workout" se abre un cuadro de dialogo do
 * La fecha en la que asignar el workout al usuario
 * La hora del workout
 
-![image](https://github.com/user-attachments/assets/b73b56ec-c2d5-4bc3-88a5-507c09b430e5)
+![image](https://github.com/user-attachments/assets/77d4486e-1069-4b43-b4fe-f8bbd5accb91)
 
+Selecciona "Afegir" para crearlo en la BBDD o "Sortir" para cancelar.
+
+![image](https://github.com/user-attachments/assets/18ccac4a-3e3b-40f9-82d0-dd2f99d85bd2)
 
 ### - Borrar un workout
 
