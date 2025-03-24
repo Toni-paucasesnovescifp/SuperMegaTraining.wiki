@@ -45,7 +45,7 @@ Si el inicio de sesión es correcto la pantalla principal se mostrará y ya esta
 
 ### * Gestión de usuarios
 
-Para crear, modificar o eliminar un usuario, desde la pantalla principal, haz click sobre el usuario a gestionar (CRUD por implementar).
+Para crear, modificar o eliminar un usuario, desde la pantalla principal, haz click sobre el usuario a gestionar ayudándote del cuadro de búsqueda si es necesario (CRUD por implementar).
 
 ### * Gestion de workouts
 
