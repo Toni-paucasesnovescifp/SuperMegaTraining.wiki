@@ -31,7 +31,7 @@ SuperMegaTraining es una aplicación de gestión de clientes donde poder asignar
 ## 4 - Uso de la aplicación
 * Inicio de sesión
 
-En la página principal del aplicativo deberás hacer click sobre la flecha dentro del circulo
+Para iniciar sesión debes hacer click sobre la flecha dentro del circulo en la página de inicio de sesión de la aplicación
 
 ![image](https://github.com/user-attachments/assets/a7eb6f69-a2c2-4468-8d8f-665afeca32c5)
 
@@ -58,3 +58,5 @@ Verás la lista de workouts asignados al usuario seleccionado y las opciones par
 
 * Gestión de exercices
 Para crear, modificar o eliminar un ejercicio de un workout, desde la pantalla principal, haz click sobre el usuario a gestionar (CRUD por implementar).
+
+Verás la lista de ejercicios asignados al workout seleccionado.
