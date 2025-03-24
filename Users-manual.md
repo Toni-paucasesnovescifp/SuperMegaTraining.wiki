@@ -71,11 +71,11 @@ Para volver a la pantalla principal y haz click sobre el botón "Volver", de est
 
 ![image](https://github.com/user-attachments/assets/ff0cb3fc-551c-4269-93a1-3ecbe0c1f7e4)
 
-## 5. Cerrar sesión en el aplicativo
+## 5. Cerrar la sesión del usuario actual
 
-Para cerrar sesión, desde la pantalla principal, haz click en el botón "Log Out", esta acción te lleva de nuevo al inicio de sesión
+Para cerrar sesión, desde la pantalla principal, haz click en el botón "Log Out", esta acción te lleva de nuevo al inicio de sesión.
 
-![image](https://github.com/user-attachments/assets/8b3fc8d9-9225-4291-bf5c-34fe35be7f14)
+![image](https://github.com/user-attachments/assets/cb92fdc0-4aab-43f2-935f-155129c9c8db)
 
 ## 6. Información adicional del aplicativo
 
