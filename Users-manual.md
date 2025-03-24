@@ -53,11 +53,12 @@ Para crear, modificar o eliminar un workout de un usuario, desde la pantalla pri
 
 Verás la lista de workouts asignados al usuario seleccionado y las opciones para añadir, borrar o modificar este justo debajo.
 
-![image](https://github.com/user-attachments/assets/a69ac140-19b3-48f1-8b64-81e74329cd78)
-
+![image](https://github.com/user-attachments/assets/181bfa2f-04bc-4cf2-bb2f-172609221d07)
 
 ### * Gestión de exercices
 
 Para crear, modificar o eliminar un ejercicio de un workout, desde la pantalla principal, haz click sobre el usuario a gestionar (CRUD por implementar).
 
-Verás la lista de ejercicios asignados al workout seleccionado.
+En la pantalla de gestión, selecciona el workout a modificar y verás a la derecha la lista de ejercicios asignados al workout seleccionado.
+
+![image](https://github.com/user-attachments/assets/13a9b043-9e94-4292-abec-d0a9b02ba2d0)
