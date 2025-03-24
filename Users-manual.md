@@ -10,7 +10,7 @@
 * Gestión de exercices
 * Volver a la pantalla principal
 5. Cerrar sesión en el aplicativo
-6. Información adicional del aplicativo (creador, versión, centro, ...)
+6. Información adicional del aplicativo
 7. Problemas y como solucionarlos
 8. FAQ
 
@@ -32,15 +32,15 @@ SuperMegaTraining es una aplicación de gestión de clientes donde poder asignar
 ## 4 - Uso de la aplicación
 * Inicio de sesión
 
-Para iniciar sesión haz click sobre la flecha dentro del circulo en la página de inicio de sesión de la aplicación
+Para iniciar sesión haz click sobre la flecha dentro del circulo en la página de inicio de sesión de la aplicación.
 
 ![image](https://github.com/user-attachments/assets/a7eb6f69-a2c2-4468-8d8f-665afeca32c5)
 
-En la ventana que se abre introduce tu usuario y contraseña
+En la ventana que se abre introduce tu usuario y contraseña.
 
 ![image](https://github.com/user-attachments/assets/ab977ff8-f060-4004-b844-7a76fa4daca8)
 
-Si el inicio de sesión es correcto la pantalla principal se mostrará y ya estarás listo para empezar a gestionar tus usuarios desde el aplicativo
+Si el inicio de sesión es correcto la pantalla principal se mostrará y ya estarás listo para empezar a gestionar tus usuarios desde el aplicativo.
 
 ![image](https://github.com/user-attachments/assets/4f25e800-53b2-452e-8b3c-f23633e01bc0)
 
@@ -76,9 +76,9 @@ Para salir correctamente del aplicativo haz click sobre "File" situado arriba de
 
 ![image](https://github.com/user-attachments/assets/91bc097f-c51e-44c0-9d26-a273d52fbb08)
 
-## 6. Información adicional del aplicativo (creador, versión, centro, ...)
+## 6. Información adicional del aplicativo
 
-Para ver información adicional del aplicativo haz click sobre "File" situado arriba derecha y selecciona "acerca de"
+Para ver información adicional del aplicativo haz click sobre "File" situado arriba derecha y selecciona "acerca de".
 
 ![image](https://github.com/user-attachments/assets/7eb30fa5-2dc5-4e20-aa07-a73d08859590)
 
