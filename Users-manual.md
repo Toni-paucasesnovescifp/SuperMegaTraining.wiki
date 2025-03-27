@@ -95,7 +95,7 @@ Aprieta "+ Exercici" para añadir nuevos ejercicios o "- Exercici" para eliminar
 
 ### * Gestión de exercices
 
-Para crear, modificar o eliminar un ejercicio de un workout, desde la pantalla principal, haz click sobre el usuario a gestionar (CRUD por implementar).
+Para crear, modificar o eliminar un ejercicio de un workout, sigue los pasos indicados en "Gestion de workouts - modificar un workout".
 
 En la pantalla de gestión, selecciona el workout a modificar y verás a la derecha la lista de ejercicios asignados al workout seleccionado.
 
@@ -136,6 +136,8 @@ Para salir correctamente del aplicativo haz click sobre "File" situado arriba de
 ![image](https://github.com/user-attachments/assets/91bc097f-c51e-44c0-9d26-a273d52fbb08)
 
 ## 8. Problemas y como solucionarlos
+
+La aplicación puede presentar problemas al cambiar entre pantallas, los paneles quedan reducidos y dejan de ser clickables, actualmente se está revisando esta problemática.
 
 ## 9. FAQ
 
