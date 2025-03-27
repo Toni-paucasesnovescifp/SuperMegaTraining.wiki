@@ -72,7 +72,26 @@ Selecciona "Afegir" para crearlo en la BBDD o "Sortir" para cancelar.
 
 ### - Borrar un workout
 
+Haz click sobre el botón "Borrar Workout" y acepta el cuadro de dialogo para proceder con la eliminación o cancelar para salir de la operación;
+
+![image](https://github.com/user-attachments/assets/03e20175-5a49-4cd4-88f9-2e8810e9651c)
+![image](https://github.com/user-attachments/assets/20d319a7-9822-4b1a-9abb-b80d1d15a9cd)
+
+Si el workout tiene un ejercicio asignado, no podrás eliminarlo, asegurate de eliminar primero todas las asignaciones de ejercicios al workout
+
+![image](https://github.com/user-attachments/assets/8875d8aa-8df8-4db0-8488-dd2f5f256b78)
+
 ### - Modificar un workout
+Haz click sobre el botón "Modificar Workout" para poder modificar;
+* El comentario que tendrá el workout
+* La fecha en la que asignar el workout al usuario
+* La hora del workout
+
+Guarda los cambios para modificarlos en la BBDD o selecciona "Sortir" para salir de la operación;
+
+Aprieta "+ Exercici" para añadir nuevos ejercicios o "- Exercici" para eliminar la asignación de un ejercicio a este workout.
+
+![image](https://github.com/user-attachments/assets/b0657cb1-bf26-42dc-b6b3-4d06a83b1f22)
 
 ### * Gestión de exercices
 
@@ -119,3 +138,7 @@ Para salir correctamente del aplicativo haz click sobre "File" situado arriba de
 ## 8. Problemas y como solucionarlos
 
 ## 9. FAQ
+
+Se puede eliminar un workout si tiene ejercicios asignados?
+
+No, para eliminar un workout primero se deben eliminar la asignación de todos los ejercicios a ese workout.
