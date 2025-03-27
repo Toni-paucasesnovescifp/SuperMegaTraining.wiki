@@ -139,6 +139,10 @@ Para salir correctamente del aplicativo haz click sobre "File" situado arriba de
 
 ## 9. FAQ
 
-Se puede eliminar un workout si tiene ejercicios asignados?
+**Se pueden añadir nuevos usuarios a la plataforma?**
+
+No, el update necesario para poder añadir nuevos usuarios está en el roadmap y será implementado a lo largo de este año
+
+**Se puede eliminar un workout si tiene ejercicios asignados?**
 
 No, para eliminar un workout primero se deben eliminar la asignación de todos los ejercicios a ese workout.
