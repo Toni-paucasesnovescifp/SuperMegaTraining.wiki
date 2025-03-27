@@ -57,7 +57,7 @@ Verás la lista de workouts asignados al usuario seleccionado y las opciones par
 
 ![image](https://github.com/user-attachments/assets/181bfa2f-04bc-4cf2-bb2f-172609221d07)
 
-### - Añadir un workout
+#### - Añadir un workout
 
 Al hacer click sobre el botón "Añadir Workout" se abre un cuadro de dialogo donde debemos introducir;
 * El comentario que tendrá el workout
@@ -70,7 +70,7 @@ Selecciona "Afegir" para crearlo en la BBDD o "Sortir" para cancelar.
 
 ![image](https://github.com/user-attachments/assets/18ccac4a-3e3b-40f9-82d0-dd2f99d85bd2)
 
-### - Borrar un workout
+#### - Borrar un workout
 
 Haz click sobre el botón "Borrar Workout" y acepta el cuadro de dialogo para proceder con la eliminación o cancelar para salir de la operación;
 
@@ -81,7 +81,7 @@ Si el workout tiene un ejercicio asignado, no podrás eliminarlo, asegurate de e
 
 ![image](https://github.com/user-attachments/assets/8875d8aa-8df8-4db0-8488-dd2f5f256b78)
 
-### - Modificar un workout
+#### - Modificar un workout
 Haz click sobre el botón "Modificar Workout" para poder modificar;
 * El comentario que tendrá el workout
 * La fecha en la que asignar el workout al usuario
